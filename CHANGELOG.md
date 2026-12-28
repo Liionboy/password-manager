@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.8.9] - 2026-12-28
+
+### Security
+
+- Update Axios to 1.23.0 to address GHSA-6746-99mh-37fc and GHSA-26pv-57r2-4g6r.
+- Update the transitive backend node-semver dependency to address GHSA-rfgr-cjwv-66j6.
+
 ## [2.8.8] - 2026-12-21
 
 ### Security
